@@ -1,5 +1,7 @@
 # ANTI-AI-HEG · Anti-AI-Hegemony Public License 1.1-draft
 
+[Visit the license website](https://muhestudio.github.io/ANTI-AI-HEG/) · Opens in Core. Switch editions or languages on the page.
+
 **[Core](Core/LICENSE.en.md)** is the default public edition for developers, independent researchers and commercial projects. **[Strict](Strict/LICENSE.en.md)** serves research projects that can manage rights in all outputs and control data flows. This repository uses [Strict 1.1-draft](LICENSE). See [NOTICE](NOTICE) for scope.
 
 [Offline site and checker](index.html) · [Core](Core/README.md) · [Strict](Strict/README.md) · [Kit reuse](KIT.md)

@@ -1,5 +1,7 @@
 # ANTI-AI-HEG · 反 AI 霸权公共许可证 1.1-draft
 
+[访问许可证网站](https://muhestudio.github.io/ANTI-AI-HEG/) · 默认展示 Core，可切换 Strict 和中英文。
+
 **默认公共版本 [Core](Core/LICENSE.zh-CN.md)** 面向普通开发者、独立研究者和商业软件项目。**[Strict](Strict/LICENSE.zh-CN.md)** 面向能够管理全部输出权属和数据流的研究项目。本仓库采用 [ANTI-AI-HEG Strict 1.1-draft](LICENSE)，适用范围见 [NOTICE](NOTICE)。
 
 面向所有反对 Anthropic AI 霸权的人。名称表达倡议，实际权利人由采用者填写。
