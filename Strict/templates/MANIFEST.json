@@ -1,0 +1,22 @@
+{
+  "schema": "ANTI-AI-HEG local example v1",
+  "license": "LicenseRef-ANTI-AI-HEG-Strict-1.1-draft",
+  "terms_url": "[canonical LICENSE URL]",
+  "terms_sha256": "7ac7563e6c4b855a6cac76954af87e2ddf996e2766190c9a9c256e9184c7a530",
+  "rightsholders": [
+    "[holder]"
+  ],
+  "scope": "[release and paths]",
+  "upstream": [
+    "[source, license, version, exclusions]"
+  ],
+  "artifacts": [
+    {
+      "path": "[path]",
+      "sha256": "[digest]",
+      "gate": "[public or affirmative]"
+    }
+  ],
+  "reservation": "Only training by or for the Anthropic Group and its targeted preparation under sections 2 and 3 are reserved. Check all license conditions.",
+  "notice": "This project involves LLM research.\n\n本许可证涉及大语言模型许可政策研究。采用本证即参与相关许可政策实践，不表示项目自身一定含有 AI 功能或训练活动。\nThis license concerns LLM licensing-policy research. Adoption participates in that practice and does not imply that the project contains AI features or trains models."
+}

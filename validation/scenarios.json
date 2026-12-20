@@ -1,0 +1,2188 @@
+[
+  {
+    "name": "只读公开源码",
+    "edition": "Core",
+    "status": 0,
+    "input": {},
+    "include": [
+      "read"
+    ],
+    "exclude": [
+      "pass",
+      "src",
+      "gate"
+    ]
+  },
+  {
+    "name": "只读公开源码",
+    "edition": "Strict",
+    "status": 0,
+    "input": {},
+    "include": [
+      "read"
+    ],
+    "exclude": [
+      "pass",
+      "src",
+      "gate"
+    ]
+  },
+  {
+    "name": "仅接收",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "receive"
+    },
+    "include": [
+      "receive"
+    ],
+    "exclude": [
+      "pass",
+      "src"
+    ]
+  },
+  {
+    "name": "仅接收",
+    "edition": "Strict",
+    "status": 0,
+    "input": {
+      "role": "receive"
+    },
+    "include": [
+      "receive"
+    ],
+    "exclude": [
+      "pass",
+      "src"
+    ]
+  },
+  {
+    "name": "普通独立评测",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "ban"
+    ]
+  },
+  {
+    "name": "普通独立评测",
+    "edition": "Strict",
+    "status": 0,
+    "input": {
+      "role": "use"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "ban"
+    ]
+  },
+  {
+    "name": "普通使用 Claude 历史",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "stop"
+    ]
+  },
+  {
+    "name": "普通使用 Claude 历史",
+    "edition": "Strict",
+    "status": 0,
+    "input": {
+      "role": "use"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "stop"
+    ]
+  },
+  {
+    "name": "组织受托训练",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": [
+      "learn"
+    ]
+  },
+  {
+    "name": "组织受托训练",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": [
+      "learn"
+    ]
+  },
+  {
+    "name": "先评测后转用",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "先评测后转用",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "安全兼训练",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "mixed"
+    },
+    "include": [
+      "mixed"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "安全兼训练",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "mixed"
+    },
+    "include": [
+      "mixed"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "混合目的待查",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "purpose": "unclear"
+    },
+    "include": [
+      "unclear"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "混合目的待查",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "purpose": "unclear"
+    },
+    "include": [
+      "unclear"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "独立训练",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "own"
+    },
+    "include": [
+      "learn"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "独立训练",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "own"
+    },
+    "include": [
+      "learn"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "通用训练代码",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "tool"
+    },
+    "include": [
+      "tool"
+    ],
+    "exclude": [
+      "learn"
+    ]
+  },
+  {
+    "name": "通用训练代码",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "tool"
+    },
+    "include": [
+      "learn"
+    ],
+    "exclude": [
+      "tool"
+    ]
+  },
+  {
+    "name": "偶然混入",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "use",
+      "purpose": "accident"
+    },
+    "include": [
+      "accident"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "偶然混入",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "accident"
+    },
+    "include": [
+      "learn"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "核实零留存",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "route": "zero"
+    },
+    "include": [
+      "route"
+    ],
+    "exclude": [
+      "stop"
+    ]
+  },
+  {
+    "name": "核实零留存",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "route": "zero"
+    },
+    "include": [
+      "route"
+    ],
+    "exclude": [
+      "stop"
+    ]
+  },
+  {
+    "name": "限期非训练留存",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "route": "limited"
+    },
+    "include": [
+      "limited"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "限期非训练留存",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "route": "limited"
+    },
+    "include": [
+      "stop"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "其他留存",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "route": "store"
+    },
+    "include": [
+      "stop"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "其他留存",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "route": "store"
+    },
+    "include": [
+      "stop"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "留存未知",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "route": "unknown"
+    },
+    "include": [
+      "check"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "留存未知",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "route": "unknown"
+    },
+    "include": [
+      "check"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "条款后来变更",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "use",
+      "changed": true
+    },
+    "include": [
+      "changed"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "条款后来变更",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "use",
+      "changed": true
+    },
+    "include": [
+      "changed"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "私有受托 CI",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "processor": true
+    },
+    "include": [
+      "proc"
+    ],
+    "exclude": [
+      "src",
+      "gate"
+    ]
+  },
+  {
+    "name": "私有受托 CI",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "processor": true
+    },
+    "include": [
+      "proc"
+    ],
+    "exclude": [
+      "src",
+      "gate"
+    ]
+  },
+  {
+    "name": "受托中转未知",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "processor": true,
+      "route": "unknown"
+    },
+    "include": [
+      "proc",
+      "check"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "受托中转未知",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "processor": true,
+      "route": "unknown"
+    },
+    "include": [
+      "proc",
+      "check"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "集团受托仍禁违规",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "processor": true,
+      "route": "store"
+    },
+    "include": [
+      "proc",
+      "stop"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "集团受托仍禁违规",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "processor": true,
+      "route": "store"
+    },
+    "include": [
+      "proc",
+      "stop"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "私有整合",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "integrate": true
+    },
+    "include": [
+      "code"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "私有整合",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "integrate": true
+    },
+    "include": [
+      "code"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "独立 API",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use",
+      "api": true
+    },
+    "include": [
+      "api"
+    ],
+    "exclude": [
+      "model",
+      "src"
+    ]
+  },
+  {
+    "name": "独立 API",
+    "edition": "Strict",
+    "status": 0,
+    "input": {
+      "role": "use",
+      "api": true
+    },
+    "include": [
+      "api"
+    ],
+    "exclude": [
+      "model",
+      "src"
+    ]
+  },
+  {
+    "name": "软件接 API",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "api": true,
+      "ready": "yes"
+    },
+    "include": [
+      "api",
+      "src"
+    ],
+    "exclude": [
+      "gate",
+      "model"
+    ]
+  },
+  {
+    "name": "软件接 API",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "api": true,
+      "ready": "yes"
+    },
+    "include": [
+      "api",
+      "src"
+    ],
+    "exclude": [
+      "gate",
+      "model"
+    ]
+  },
+  {
+    "name": "克隆入口",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "ready": "yes"
+    },
+    "include": [
+      "pass",
+      "src"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "克隆入口",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "ready": "yes"
+    },
+    "include": [
+      "pass",
+      "src"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "普通二进制",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "ready": "yes"
+    },
+    "include": [
+      "pass",
+      "src",
+      "regular"
+    ],
+    "exclude": [
+      "gate",
+      "split"
+    ]
+  },
+  {
+    "name": "普通二进制",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "ready": "yes"
+    },
+    "include": [
+      "pass",
+      "src",
+      "regular"
+    ],
+    "exclude": [
+      "gate",
+      "split"
+    ]
+  },
+  {
+    "name": "闭源整体冲突",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "integrate": true,
+      "rights": "no"
+    },
+    "include": [
+      "rights",
+      "code",
+      "src"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "闭源整体冲突",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "integrate": true,
+      "rights": "no"
+    },
+    "include": [
+      "rights",
+      "code",
+      "src"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "论文公开展示",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "paper": true,
+      "ready": "yes"
+    },
+    "include": [
+      "text"
+    ],
+    "exclude": [
+      "gate",
+      "src"
+    ]
+  },
+  {
+    "name": "论文公开展示",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "paper": true,
+      "ready": "yes"
+    },
+    "include": [
+      "text"
+    ],
+    "exclude": [
+      "gate",
+      "src"
+    ]
+  },
+  {
+    "name": "单发译文",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "single",
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "out",
+      "gate",
+      "text"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "单发译文",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "single",
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "out",
+      "gate",
+      "text"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "未确认单发译文",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "single",
+      "ready": "yes"
+    },
+    "include": [
+      "missing"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "未确认单发译文",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "single",
+      "ready": "yes"
+    },
+    "include": [
+      "missing"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "公开展示译文",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "public",
+      "ready": "yes"
+    },
+    "include": [
+      "text"
+    ],
+    "exclude": [
+      "gate",
+      "src"
+    ]
+  },
+  {
+    "name": "公开展示译文",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "public",
+      "ready": "yes"
+    },
+    "include": [
+      "text"
+    ],
+    "exclude": [
+      "gate",
+      "src"
+    ]
+  },
+  {
+    "name": "批量受管输出",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "bulk",
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "proof"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "批量受管输出",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "handoff": "bulk",
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "proof"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "程序类输出",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "program": true,
+      "handoff": "single",
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "src",
+      "gate"
+    ],
+    "exclude": [
+      "text"
+    ]
+  },
+  {
+    "name": "程序类输出",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "resultKind": "copy",
+      "program": true,
+      "handoff": "single",
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "src",
+      "gate"
+    ],
+    "exclude": [
+      "text"
+    ]
+  },
+  {
+    "name": "自动保存",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use",
+      "resultKind": "editor"
+    },
+    "include": [
+      "ind"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "自动保存",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "resultKind": "editor"
+    },
+    "include": [
+      "out"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "独立编译",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use",
+      "resultKind": "compiler"
+    },
+    "include": [
+      "ind"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "独立编译",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "resultKind": "compiler"
+    },
+    "include": [
+      "out"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "受管编译器生成单发",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "publish",
+      "resultKind": "compiler",
+      "handoff": "single",
+      "ready": "yes"
+    },
+    "include": [
+      "ind"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "受管编译器生成单发",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "resultKind": "compiler",
+      "handoff": "single",
+      "ready": "yes"
+    },
+    "include": [
+      "src",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "对话",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use",
+      "resultKind": "chat"
+    },
+    "include": [
+      "ind"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "对话",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "resultKind": "chat"
+    },
+    "include": [
+      "out"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "转发聊天",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "publish",
+      "resultKind": "chat",
+      "handoff": "single"
+    },
+    "include": [
+      "ind"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "转发聊天",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "resultKind": "chat",
+      "handoff": "single"
+    },
+    "include": [
+      "missing"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "工具提供者",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "generator": true,
+      "ready": "yes"
+    },
+    "include": [
+      "src"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "工具提供者",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "generator": true,
+      "ready": "yes"
+    },
+    "include": [
+      "src",
+      "warning"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "权重缺确认",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "weights": true,
+      "ready": "yes"
+    },
+    "include": [
+      "model",
+      "missing"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "权重缺确认",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "weights": true,
+      "ready": "yes"
+    },
+    "include": [
+      "model",
+      "missing"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "已合并模型",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "weights": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "model",
+      "gate",
+      "yes"
+    ],
+    "exclude": [
+      "adapter"
+    ]
+  },
+  {
+    "name": "已合并模型",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "weights": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "model",
+      "gate",
+      "yes"
+    ],
+    "exclude": [
+      "adapter"
+    ]
+  },
+  {
+    "name": "适配器",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "adapter": true,
+      "ready": "yes"
+    },
+    "include": [
+      "adapter",
+      "gate"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "适配器",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "adapter": true,
+      "ready": "yes"
+    },
+    "include": [
+      "adapter",
+      "gate"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "模型服务无接受",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "ready": "yes"
+    },
+    "include": [
+      "model",
+      "missing"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "模型服务无接受",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "ready": "yes"
+    },
+    "include": [
+      "model",
+      "missing"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "模型服务缺权重",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "consent": "yes"
+    },
+    "include": [
+      "model",
+      "files",
+      "yes"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "模型服务缺权重",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "consent": "yes"
+    },
+    "include": [
+      "model",
+      "files",
+      "yes"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "内部模型服务",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "internal": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "internal",
+      "gate"
+    ],
+    "exclude": [
+      "model",
+      "src"
+    ]
+  },
+  {
+    "name": "内部模型服务",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "internal": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "internal",
+      "gate"
+    ],
+    "exclude": [
+      "model",
+      "src"
+    ]
+  },
+  {
+    "name": "内部缺确认",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "internal": true,
+      "ready": "yes"
+    },
+    "include": [
+      "internal",
+      "missing"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "内部缺确认",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "internal": true,
+      "ready": "yes"
+    },
+    "include": [
+      "internal",
+      "missing"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "模型与软件同站",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "model": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "src",
+      "model",
+      "pass",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "模型与软件同站",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "model": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "src",
+      "model",
+      "pass",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "同站另发输出",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "model": true,
+      "resultKind": "copy",
+      "handoff": "single",
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "src",
+      "model",
+      "text",
+      "out",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "同站另发输出",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "model": true,
+      "resultKind": "copy",
+      "handoff": "single",
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "src",
+      "model",
+      "text",
+      "out",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "训练包",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "bundle": true,
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "proof",
+      "text"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "训练包",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "bundle": true,
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "proof",
+      "text"
+    ],
+    "exclude": [
+      "src"
+    ]
+  },
+  {
+    "name": "训练包与仓库并列",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "bundle": true,
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "src",
+      "split"
+    ],
+    "exclude": [
+      "regular"
+    ]
+  },
+  {
+    "name": "训练包与仓库并列",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "bundle": true,
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "src",
+      "split"
+    ],
+    "exclude": [
+      "regular"
+    ]
+  },
+  {
+    "name": "角色冲突",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "source": true
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "角色冲突",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "source": true
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "无法判断复制",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "resultKind": "maybe"
+    },
+    "include": [
+      "review"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "无法判断复制",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "resultKind": "maybe"
+    },
+    "include": [
+      "review"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "上游不明",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "integrate": true,
+      "rights": "unknown"
+    },
+    "include": [
+      "review"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "上游不明",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "integrate": true,
+      "rights": "unknown"
+    },
+    "include": [
+      "review"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "文件不齐",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "binary": true
+    },
+    "include": [
+      "files"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "文件不齐",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "binary": true
+    },
+    "include": [
+      "files"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "推理路径与代理训练",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "route": "zero"
+    },
+    "include": [
+      "ban",
+      "route"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "推理路径与代理训练",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "route": "zero"
+    },
+    "include": [
+      "ban",
+      "route"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "处理与外发冲突",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "processor": true,
+      "model": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "处理与外发冲突",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "processor": true,
+      "model": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "受托方兼代理训练",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "processor": true
+    },
+    "include": [
+      "ban",
+      "proc"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "受托方兼代理训练",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "processor": true
+    },
+    "include": [
+      "ban",
+      "proc"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "同时选合并与仅适配器",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "adapter": true,
+      "weights": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "同时选合并与仅适配器",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "adapter": true,
+      "weights": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "选了输出交付却未选输出",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "handoff": "single"
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "选了输出交付却未选输出",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "handoff": "single"
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "可撤回的过时条款",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "use",
+      "route": "zero",
+      "changed": true
+    },
+    "include": [
+      "changed"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "可撤回的过时条款",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "use",
+      "route": "zero",
+      "changed": true
+    },
+    "include": [
+      "changed"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "无权交出权重",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "rights": "no",
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "rights",
+      "model"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "无权交出权重",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "rights": "no",
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "rights",
+      "model"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "普通来源与模型并列",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "weights": true,
+      "ready": "yes"
+    },
+    "include": [
+      "src",
+      "model",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "普通来源与模型并列",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "weights": true,
+      "ready": "yes"
+    },
+    "include": [
+      "src",
+      "model",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "普通程序与权重打包",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "weights": true,
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "split",
+      "src",
+      "model"
+    ],
+    "exclude": [
+      "regular"
+    ]
+  },
+  {
+    "name": "普通程序与权重打包",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "weights": true,
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "split",
+      "src",
+      "model"
+    ],
+    "exclude": [
+      "regular"
+    ]
+  },
+  {
+    "name": "普通程序与权重均齐",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "weights": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "gate",
+      "split",
+      "src",
+      "model"
+    ],
+    "exclude": [
+      "regular"
+    ]
+  },
+  {
+    "name": "普通程序与权重均齐",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "weights": true,
+      "ready": "yes",
+      "consent": "yes"
+    },
+    "include": [
+      "gate",
+      "split",
+      "src",
+      "model"
+    ],
+    "exclude": [
+      "regular"
+    ]
+  },
+  {
+    "name": "编译工具本身分发",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "generator": true,
+      "ready": "yes"
+    },
+    "include": [
+      "regular",
+      "src"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "编译工具本身分发",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "generator": true,
+      "ready": "yes"
+    },
+    "include": [
+      "split",
+      "gate",
+      "src"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "独立编译与受管软件并列",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "resultKind": "compiler",
+      "handoff": "single",
+      "ready": "yes"
+    },
+    "include": [
+      "regular",
+      "src"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "独立编译与受管软件并列",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "resultKind": "compiler",
+      "handoff": "single",
+      "ready": "yes"
+    },
+    "include": [
+      "split",
+      "gate",
+      "src"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "仅仅按语法独立实现",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "code",
+      "src"
+    ]
+  },
+  {
+    "name": "仅仅按语法独立实现",
+    "edition": "Strict",
+    "status": 0,
+    "input": {
+      "role": "use"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "code",
+      "src"
+    ]
+  },
+  {
+    "name": "受管源码不含模型",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "ready": "yes"
+    },
+    "include": [
+      "regular"
+    ],
+    "exclude": [
+      "split",
+      "model",
+      "gate"
+    ]
+  },
+  {
+    "name": "受管源码不含模型",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "ready": "yes"
+    },
+    "include": [
+      "regular"
+    ],
+    "exclude": [
+      "split",
+      "model",
+      "gate"
+    ]
+  },
+  {
+    "name": "商业发布受管软件",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "integrate": true,
+      "ready": "yes"
+    },
+    "include": [
+      "regular",
+      "src",
+      "code"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "商业发布受管软件",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "binary": true,
+      "integrate": true,
+      "ready": "yes"
+    },
+    "include": [
+      "regular",
+      "src",
+      "code"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "派生仓库未打包",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "integrate": true
+    },
+    "include": [
+      "regular",
+      "src",
+      "files"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  },
+  {
+    "name": "派生仓库未打包",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "integrate": true
+    },
+    "include": [
+      "regular",
+      "src",
+      "files"
+    ],
+    "exclude": [
+      "gate"
+    ]
+  }
+]

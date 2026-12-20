@@ -1,0 +1,4 @@
+# Optional example for a dedicated path only. Check actual crawler identities.
+# This neither authenticates crawlers nor expresses the whole license.
+User-agent: ClaudeBot
+Disallow: /restricted-training/
