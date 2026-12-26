@@ -1,0 +1,14 @@
+# Lock all repository text and SVG artifacts to LF across all platforms
+# so SHA-256 digests and offline verification remain deterministic under Windows core.autocrlf=true.
+* text=auto eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.cjs text eol=lf
+*.js text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+*.example text eol=lf
+LICENSE text eol=lf
+NOTICE text eol=lf
+SHA256SUMS text eol=lf

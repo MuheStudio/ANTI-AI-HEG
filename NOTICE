@@ -1,7 +1,7 @@
 MuheStudio · ANTI-AI-HEG
-LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
-本仓库原创项目材料采用 Strict。Core 与 Strict 许可文本、配套模板和工具依 §11.4 与 KIT.md 提供复用授权。
-Original project materials use Strict. License texts and adoption aids carry the reuse permissions in §11.4 and KIT.md.
-初始发布 / Initial publication · corresponding source https://github.com/MuheStudio/ANTI-AI-HEG
+LicenseRef-ANTI-AI-HEG-Strict-1.2
+本仓库原创项目材料采用 Strict。Core 与 Strict 许可文本、配套模板和工具依 §11.4 与 KIT.md 提供复用授权（保留 §§2–3 禁训限制）。
+Original project materials use Strict. License texts and adoption aids carry the reuse permissions in §11.4 and KIT.md (reserving §§2–3 training restrictions).
+官方源码仓库 / Canonical repositories · https://github.com/MuheStudio/ANTI-AI-HEG · https://cnb.cool/muhestudio/ANTI-AI-HEG
 This project involves LLM research.
-本许可证涉及大语言模型许可政策研究。This license concerns LLM licensing-policy research.
+本许可证涉及大语言模型许可政策研究。采用本证即参与相关许可政策实践，不表示项目自身一定含有 AI 功能或训练活动。This license concerns LLM licensing-policy research. Adoption participates in that practice and does not imply that the project contains AI features or trains models.

@@ -1,3 +1,4 @@
 Copyright (c) [year] [rightsholder]
-SPDX-License-Identifier: LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
+SPDX-License-Identifier: LicenseRef-ANTI-AI-HEG-Strict-1.2
+Rights-Reserved: TDM reserved for restricted training under EU 2019/790 Art. 4(3), subject to LICENSE
 See LICENSE and NOTICE for terms, scope, credits and research notice.

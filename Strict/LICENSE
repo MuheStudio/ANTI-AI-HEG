@@ -1,38 +1,42 @@
-# ANTI-AI-HEG Strict 1.1-draft · 反 AI 霸权公共许可证 · 中文基准文本
+# ANTI-AI-HEG Strict 1.2 · 反 AI 霸权公共许可证 · 中文基准文本
 
-LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
+LicenseRef-ANTI-AI-HEG-Strict-1.2
 
 ## 1　适用范围与授权
 
-1.1　“作品”指权利人明确标注适用本版的代码、软件、文档、研究、数据集、评测、模型、权重、提示词、配置等材料。“受管材料”含作品、其受保护部分及改编、第 5 至 7 条纳入的组合、训练成果和输出。“同证”指仅以所指定版本和分型的完整条款许可，逐级保留传递责任。
+1.1　“作品”指权利人明确标注适用本版的代码、软件、文档、研究、数据集、评测、模型、权重、提示词、配置等材料。“受管材料”含作品、其受保护部分及改编、第 5 至 7 条纳入的组合、训练成果和输出。“同证”指以所指定版本和分型的完整条款许可并逐级保留传递责任；同一统一程序、训练成果或不可分受管输出同时纳入同版本 Core 与 Strict 受管材料时，按第 11.4 条整体适用同版本 Strict 条款视为满足同证。
 
-1.2　在遵守本证的条件下，每位许可人在其有权授权的范围内，向任何人授予全球、免许可费、非独占、在权利存续期内除第 11 条外不可撤销的许可，允许获取、运行、研究、复制、修改、训练、合并、展示、分发、再许可、收费及商业部署受管材料。接收者直接从各许可人获得其相应许可。
+1.2　在遵守本证的条件下，每位许可人在其有权授权的范围内，向非第 2 条受禁集团的任何人授予全球、免许可费、非独占、在权利存续期内除第 11 条外不可撤销的许可，允许获取、运行、研究、复制、修改、训练、合并、展示、分发、再许可、收费及商业部署受管材料。接收者直接从各许可人获得其相应许可。
 
-1.3　贡献者保留权利。明知本证并明确按本证提交贡献供纳入者，按同证许可其贡献，并就其能授权且实施该贡献本身或提交时与本作品的组合所必然侵犯的专利权项，免费许可制造、委托制造、使用、销售、许诺销售和进口该贡献。无商标、人格、隐私或第三方权利的默示许可。
+1.3　实际拥有或有权处分相应权利的主体方为权利人；仓库所有者、维护者、上传者、雇主、单一贡献者或账户持有人不单凭该身份自动成为全部材料的权利人，亦无权越权许可他人贡献的材料。贡献者保留自身权利。明知本证并明确按本证提交贡献供纳入者，按同证许可其贡献，并就其能授权且实施该贡献本身或提交时与本作品的组合所必然侵犯的专利权项，免费许可制造、委托制造、使用、销售、许诺销售和进口该贡献。无商标、人格、隐私或第三方权利的默示许可。
 
-1.4　第 3 条界定授权范围。第 3 至 11 条中适用于需许可行为的义务是该行为的许可条件。明确有效接受者还独立向第 8.4 条相对方承诺遵守上述义务，尤其不得自行、委托或明知协助受禁训练及准备，即使主张另有使用依据，亦以法律允许约定的范围为限。超出专有权的要求仅约束依法受合同约束者。浏览、沉默、下载本身不构成接受。不得排除的法定权利与例外不受影响。本证不创设版权或转移原有权属。
+1.4　第 2、3 条界定授权边界。第 3 至 11 条中适用于需许可行为的义务是该行为的前置许可条件。通过第 8.2 条明确确认，或超越单纯人类阅读检视而实施自动化批量抓取、将受管材料纳入训练或数据准备管线、复制分发、修改整合、商业部署的主体，均在法律允许范围内视为有效接受本证，并独立向提供者及第 8.4 条相对方承诺遵守上述义务，尤其不得自行、委托或明知协助受禁训练及准备，即使另主张其他使用依据。超出专有权的要求仅约束依法受合同约束者。单纯人类浏览、阅读或沉默本身不构成接受。不得排除的法定权利与例外不受影响。本证不创设版权或转移原有权属。
 
-## 2　Anthropic 相关主体
+## 2　受禁霸权主体与退出机制
 
-2.1　“集团”仅指 Anthropic, PBC、其继承者及承接受限业务或相应权利的受让人，以及控制前述主体、受其控制或与其同受控制的实体。控制指直接或间接持有超过 50% 的投票权益，或有直接决定管理或政策的实际权力。恰好 50% 而无该权力不满足条件。单纯投资、采购、合作或云托管不构成控制。
+2.1　“集团”（或“受禁集团”）指满足下列任一条件的控制集团（含该主体、其继承者、受限业务或权利受让人、控制该主体或受其控制或同受控制的关联方，以及协同合资或专项受资助代持方；“控制”指直接或间接持有超过 50% 的投票权益，或享有直接决定管理或核心政策的实际权力，恰好 50% 而无该权力或单纯少数股权投资、常规采购、云托管不构成控制）：（一）具名主体：Anthropic, PBC 及其控制集团；（二）行为触发主体：任何在公开可得的第三方作品上训练、后训练或委托训练通用或基础人工智能模型，却对该模型、同族模型或后续模型实施“非对称研究封锁”（以政策、分类器或能力上限阻断或实质降级公众开展合法科学、软件、防御安全或预训练、架构、分词器、优化器、规模扩展研究，而保留内部或特权模型不受同等限制）或“非对称特权圈地”（仅向特邀、自由裁量筛选或排他伙伴开放前沿通用模型能力，拒绝按公平公开条款向公众提供实质对等能力）的控制集团。
 
-2.2　高管、董事、员工、顾问、承包商、代理人及其他受托方仅在代表集团、受其委托或按其指示开展有关活动时纳入。无关的个人工作、独立研究、以往或当前的工具使用及账户持有均不单独触发限制。
+2.2　高管、董事、员工、顾问、承包商、代理人及其他受托方仅在代表集团、受其委托或按其指示开展相关活动时纳入；无关个人工作、独立研究、既往或当前工具使用及账户持有均不单独触发限制。第三方云平台、算力商或模型市场仅在代集团托管、微调、评测、商业分发触发第 2.1 条的受限模型或向其输送训练及评测数据的特定工作负载范围内纳入，绝不波及该平台的无关云服务、开源团队或其他非受禁客户的工作负载。
 
-2.3　集团所有、运营或控制的 Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot、内部研究模型、抓取、训练、评测和数据处理系统及其更名或接替产品，仅在为集团自身利益运行时纳入。为独立用户处理请求所收的一般服务费本身不证明训练受益。系统行为归于相应运营主体。
+2.3　集团所有、运营或控制的系统（包括但不限于 Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot、内部研究模型、抓取、训练、评测及数据处理系统，以及其他触发第 2.1 条集团的同类系统、更名或接替产品），仅在为该集团自身利益运行时纳入。为独立用户处理请求所收的一般服务费本身不证明训练受益。系统行为归于相应运营主体。
+
+2.4　下列情形不单独触发第 2.1 条第（二）项行为排除：（一）已公开发布该未受限或受门禁模型（或实质对等模型）的不设限开放权重供公众研究与使用；（二）严格限于阻断违法犯罪、儿童性虐待材料、非自愿私密影像、生化核放武器或未授权主动网络攻击与恶意软件、且未借此充当研究封锁借口的窄安全护栏；（三）遵守强制性制裁、出口管制或有约束力的法律；（四）每个模型家族自首次外部访问起不超过连续 90 日（不得借改名或重发重置）的单次非商业预发布红队测试窗口，期满全面开放、开放权重或永久撤回；（五）客观公开的定价、配额或容量排队。
+
+2.5　原本非受禁的主体一旦触发第 2.1 条，其第 3 条相关权利自触发时起面向未来终止，但不追溯否定此前已合规完成的独立成果。任何受禁集团（含第 2.1 条具名集团及行为触发集团）全面、公开且可核查地终止并解除全部触发第 2.1 条的非对称限制（或按第 2.4 条第（一）项开放对等无限制权重）并连续保持满 30 日，或第 2.2 条云中介停止相关受限工作负载满连续 30 日的，自期满之日起自动恢复面向未来的非受禁被许可资格，但不免除既往侵权或未纠正违约责任；若日后再次实施触发行为，立即重新受禁。
 
 ## 3　定向训练保留
 
-3.1　不授予集团为自身或他人训练模型的权利，也不授予任何人为集团训练的权利。禁止以受管材料全部或部分进行此类预训练、继续预训练、监督或非监督学习、微调、LoRA、QLoRA、强化学习、偏好优化、蒸馏及其他学习参数或更新模型的行为。集团纯粹提供通用算力、未决定训练且无法接触训练内容时，不仅因出租设施视为训练者。
+3.1　不授予集团为自身或他人训练模型的权利，也不授予任何人为集团训练或向集团提供受管合成训练语料、蒸馏信号、教师轨迹的权利。禁止以受管材料全部或部分（含由受管模型生成的训练语料与学习信号）进行此类预训练、继续预训练、监督或非监督学习、微调、LoRA、QLoRA、强化学习、偏好优化、蒸馏及其他学习参数或更新模型的行为。集团纯粹提供通用算力、未决定训练且无法接触训练内容时，不仅因出租设施视为训练者。仓库维护者、上传者或用户的单方自证、平台服务条款或付费套餐均不创设本条豁免；任何单独授权须由实际拥有对应权利的权利人或持书面授权证明的代表签署列明作品、被授权方与允许范围的专项书面协议。
 
 3.2　受禁训练是活动的一个具体且实质目的，即禁止为此收集、抓取、索引、保留、清洗、分词、标注、合成、筛选或评测材料，或制备数据与反馈。包括用来学习奖励模型、路由器、选择器或更新其他学习组件的信号。另有安全或研究目的不豁免。纯独立评测、安全审查、阅读、普通推理和一般商业使用允许。事后转用从转用或为此准备时受限，不追溯否定真实独立活动。
 
-3.3　在适用法律容许范围内，许可人仅就上述受禁目的明确保留文本与数据挖掘权利，包括在欧盟指令 2019/790 第 4 条第 3 款适用时。网络发布者应另以适当机器可读方式标注范围。未配置爬虫规则不构成另行许可。法定例外按第 1.4 条处理。
+3.3　在适用法律容许范围内，许可人仅就上述受禁目的明确保留文本与数据挖掘权利，包括在欧盟指令 2019/790 第 4 条第 3 款及全球同类法律适用时。网络发布者可另以机器可读方式（如 robots.txt、W3C TDM 保留文件或 HTTP 响应头）标注范围。未配置爬虫规则不构成另行许可。法定例外按第 1.4 条处理。
 
-3.4　按实际指示、规格、经费条件、验收指标、访问权、利益安排及可核实数据流综合认定。预先安排的代训、分拆任务和通过交付物间接回流均计入。日后独立购买成品作推理、一般投资、雇佣身份或未知的未来用途单独不足以认定代训。对方后续训练另行判断。
+3.4　按实际指示、规格、经费条件、验收指标、访问权、利益安排及可核实数据流综合认定。预先安排的代训、分拆任务、通过交付物间接回流，以及集团事后采购或接收受管合成训练语料、蒸馏信号用于学习更新均计入。日后独立购买成品仅作普通推理、一般投资、雇佣身份或未知的未来用途单独不足以认定代训。非受禁被许可人在既无实际知情亦无公开声明或书面通知的情况下，善意与尚未公开显露触发第 2.1 条第（二）项行为的主体正常往来不单独构成违约，得知后须停止向其转供受管训练材料。
 
 ## 4　工具选择与内容零留存
 
-4.1　用户可自由选择 AI 和开发工具。仅当用户向集团控制的处理服务直接或经代理、路由、插件等发送受管材料时，须在提交前确认全链路同时满足不用于训练及绝对零内容留存。纯离线、不上传且不回传的本地处理允许。其他独立工具仍受同证和反规避条款约束。
+4.1　用户可自由选择 AI 和开发工具。仅当用户向集团控制的处理服务直接或经代理、路由、插件等发送受管材料时，须在提交前确认全链路同时满足不用于训练及绝对零内容留存。纯离线、不上传且不回传的本地处理允许。其他独立工具仍受同证和反规避条款约束。第 11.4 条所列许可正文与模板审阅除外。
 
 4.2　仅可在请求期间作必要的瞬时处理。响应、失败或取消后，服务商及中间商不得保留输入、输出、原文片段、可恢复缓存、日志、备份、内容衍生特征或审查副本。只可保留无法还原内容的必要计费元数据。独立用户自行留存自己的结果不在此限。
 
@@ -42,7 +46,7 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 5　项目整体互惠
 
-5.1　复制或改编作品中受保护的代码并整合、静态链接，或通过动态链接、插件、模型组件构成统一程序时，从整合之时起须将组合项目整体按同证管理及许可，包括内部开发。应在项目根部或等效记录中标明版本、覆盖范围和第三方例外。不得对受管部分附加阻止本证权利的限制。
+5.1　复制或改编作品中受保护的代码并整合、静态链接，或通过动态链接、插件、模型组件构成统一程序时，从整合之时起须将组合项目整体按同证管理及许可，包括内部开发。同版本 Core 与 Strict 组合按第 11.4 条整体适用 Strict。应在项目根部或等效记录中标明版本、覆盖范围和第三方例外。不得对受管部分附加阻止本证权利的限制。
 
 5.2　判断统一程序时考虑共享内部数据结构、专用接口、相互依存及是否共同实现不可分的功能。独立进程通过通用 API 通信、并列收录或独立实现相同思想，不单凭这些事实触发整体同证。仅调用服务不会改变调用方的许可，但收到的输出另按第 7 条处理。
 
@@ -50,17 +54,17 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 5.4　对应源码为实际用于修改的形式，包括受管组合项目的代码、构建、安装及运行所需脚本、配置和接口定义。列出独立依赖及获取方式，使用可用的占位配置代替密钥。保留第三方原授权和声明。权利不兼容时须先另获许可、替换或拆分，不能借本证改写上游权利或强行整合。
 
-5.5　可自由在公开仓库发布、克隆、派生、收费分发及通过包管理器交付普通受管软件，无须登记、逐一签约或公开无关项目。源码包本身已含第 5.4 条所需材料时无需重复提供。二进制包可附同版本源码或清楚标注免费的稳定直达地址，在分发期间保持可取并确保接收者交付时可保存。未改可标“未修改”。第 8.2 条特殊交付和另有的工具警示仍适用。
+5.5　可自由在公开仓库发布、克隆、派生、收费分发及通过包管理器交付普通受管软件，无须登记、逐一签约或公开无关项目。源码包本身已含第 5.4 条所需材料时无需重复提供。二进制包可附同版本源码或清楚标注免费的稳定直达地址，在分发期间保持可取并确保接收者交付时可保存。未改可标“未修改”。第 8.2 条特殊交付和第 7.4 条工具警示仍适用。
 
 5.6　单纯使用独立工具、系统库、操作系统、标准协议、语言接口或同一仓库、包、容器，不足以认定统一程序。仅有思想、事实、算法原理、惯用写法或依法不受保护的片段，不触发代码整合同证。实质嵌入受保护实现或通过专用接口构成统一程序仍按第 5.1、5.2 条判断。不得只靠拆文件、拆仓库或更换进程名称规避。
 
 ## 6　训练成果与可修改模型
 
-6.1　除第 3 条外，可以训练。将受管材料直接作为训练样本、训练代码、教师模型、初始权重、训练反馈或奖励数据用于训练、微调、强化学习或蒸馏时，所得模型、检查点、增量权重和适配器从产生时即须同证。后续合并、量化、转换、继续训练和蒸馏逐代适用。独立评测不使被测模型仅因此改证。
+6.1　除第 3 条外，可以训练。将受管材料直接作为训练样本、训练代码、教师模型、初始权重、训练反馈或奖励数据用于训练、微调、强化学习或蒸馏，或利用受管模型生成合成训练语料与学习信号训练其他模型或组件时，所得合成训练数据集、模型、检查点、增量权重和适配器自产生时即逐代同证，及于后续合并、量化、转换、继续训练和蒸馏。独立评测不使被测模型仅因此改证。同版本 Core 与 Strict 材料混训按第 11.4 条整体适用 Strict。
 
-6.2　对外分发受管模型或对外提供其生成、推理等模型能力时，按第 5.3 条的时间、对象和免费方式提供可继续修改的实际权重。仅受管成果为可分离适配器时可只交该适配器并注明底座。仅有端点、仅推理格式或以补丁替代已合并的完整模型均不足。内部服务免对外交付，接受要求见第 8 条。
+6.2　对外分发受管模型或对外提供其生成、推理等模型能力时，须按第 5.3 条的时间、对象和免费方式提供可继续修改的实际权重。仅当受管成果确为可分离适配器，且其所依赖的底座模型已向实际接收者或公众合法公开提供可加载运行的实际权重、底座条款不禁止加载与修改该同证适配器时，方可只交该适配器并注明底座确切获取方式；底座未公开提供可加载权重（如专有闭源底座）的，不得借分离薄适配器免除完整可修改权重交付或对外提供该受管模型能力。仅有端点、仅推理格式或以补丁替代已合并模型均不足。内部服务免对外交付，接受要求见第 8 条。
 
-6.3　同时提供架构配置、分词器及其来源、底座名称和确切版本、训练材料来源与许可概述、加载和继续修改所需的训练、合并、转换及部署脚本。独立第三方依赖可指向可合法获取的版本。无须披露私人原始语料、个人身份、凭据或无权公布的数据。缺少合法交付必要组成部分的权利时，不得对外提供该成果。
+6.3　同时提供架构配置、分词器及其来源、底座名称和确切版本、训练材料来源与许可概述、加载和继续修改所需的训练、合并、转换及部署脚本。独立第三方依赖可指向可合法获取的版本。无须披露私人原始语料、个人身份、凭据或无权公布的数据。缺少合法交付必要组成部分（含第 6.2 条合格公开底座或完整可修改权重）的权利时，不得对外提供该成果。
 
 6.4　仅提供独立界面或通用 API 连接，不会使独立远端模型同证。转供受管模型能力的运营者须确保实际用户能取得第 6.2、6.3 条材料，可经原提供方有效直达链接履行。仅将模型用于内部辅助而不提供其能力不算模型服务。软件、模型及另行交付的受管输出可同时触发各自义务。
 
@@ -76,11 +80,11 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 8　传递与明确接受
 
-8.1　每次分发、转交、再许可或开放受管服务时，提供者须保留并提供本版全文、权利人与署名、适用范围、变更、必要来源及第 10 条声明。每级须逐级传递同样的完整条件，包括本款，不得以保密约定阻断。可用随包文件、服务内持续显著且可保存的直达入口履行，脱离服务的副本须自带。
+8.1　每次分发、转交、再许可或开放受管服务时，提供者须保留并提供本版全文、自定义 SPDX 标识、权利人与署名、适用范围、变更、必要来源及第 10 条声明。上述版权、署名、许可标识及发布清单链接在适用法（如美国版权法第 1202(c) 条及各国电子权利管理信息规则）构成权利管理信息的范围内，任何人在复制、抓取、入库或分发时均不得故意移除或篡改（本款不声称普通文本声明本身构成技术加密访问控制措施）。每级须逐级传递同样的完整条件，包括本款，不得以保密约定阻断。可用随包文件、服务内持续显著且可保存的直达入口履行，脱离服务的副本须自带。
 
-8.2　提供者在向他人开放受管模型服务（含内部，纯个人自用除外）、提供受管权重、检查点、适配器、专门训练包、批量输出或另行定向交付单项受管输出（含邮件、消息）前，须显著提示第 1.4、3、4、5 至 9、11 条，特别是绝对零留存、全部输出同证和第 7.4 条提前确认。单独交付受管编译器生成的程序也须确认。提供可保存全文、解释渠道和拒绝选项，取得接收者事先明确接受。普通软件的源码、二进制包和例行构建版本，不因编译、打包或传输方式本身成为单项受管输出，无须上述确认。包内另含受控材料或另有特殊义务时，仅对相应材料或功能履行。
+8.2　提供者在向他人开放受管模型服务（含内部，纯个人自用除外）、提供受管权重、检查点、适配器、专门训练包、合成训练语料包、批量输出或另行定向交付单项受管输出（含邮件、消息）前，须显著提示第 1.4、2、3、4、5 至 9、11 条，特别是绝对零留存、全部输出同证和第 7.4 条提前确认。单独交付受管编译器生成的程序也须确认。提供可保存全文、解释渠道和拒绝选项，取得接收者事先明确接受。普通软件的源码、二进制包和例行构建版本，不因编译、打包或传输方式本身成为单项受管输出，无须上述确认。包内另含受控材料或另有特殊义务时，仅对相应材料或功能履行。
 
-8.3　普通公开源码浏览、Git 克隆、源码归档下载、公开展示文章、论文或图像可免接受手续，发布者仍须在同页或显著相邻入口提供第 8.1 条材料和必要交付物。按实质区分，不得把模型文件、专门训练包、批量输出、模型服务或另行定向交付受管输出伪装为公开阅读。只读访客无发布者义务。
+8.3　人类访客的普通公开源码浏览、常规开发目的的 Git 克隆、源码归档下载及公开阅读文章、论文或图像免第 8.2 条事前确认手续，发布者仍须在同页或显著相邻入口提供第 8.1 条材料和必要交付物。自动化批量抓取、训练语料采集及数据准备管线不适用本款免确认待遇。按实质区分，不得把模型文件、专门训练包、批量输出、模型服务或另行定向交付受管输出伪装为公开阅读。单纯人类只读访客无发布者义务。
 
 8.4　接受方与事先明示的提供者订约。提供者须列明可识别的上游权利人与对应材料，双方约定这些权利人就各自材料可依法直接请求履行第 3、8、9 条并主张相应救济，保留法定拒绝及抗辩。组织由有权代表确认主体、授权角色和范围。个人可用匿名凭证。拒绝时不开放需确认的通道，保留普通阅读。
 
@@ -90,11 +94,11 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 9　反规避与合理核实
 
-9.1　不得为第 3 条所禁目的自行、委托或明知而协助转交、销售、代采或处理材料。不得以中间人、分包、拆分任务、剥离来源、格式转换、合成替代、翻译改写、蒸馏、公司重组或更名掩盖真实训练目的。合法的独立训练和普通合作不因此被推定违规。
+9.1　不得为第 3 条所禁目的自行、委托或明知而协助转交、销售、代采或处理材料。不得以中间人、分包、拆分任务、剥离或伪造来源及第 8.1 条权利管理信息、格式转换、合成语料替代、翻译改写、教师信号蒸馏、闭源底座挂载薄适配器、洁净室中介、公司重组或更名掩盖真实训练目的或规避权重与源码交付义务。合法的独立训练和普通合作不因此被推定违规。
 
-9.2　权利人须书面列明具体材料、权利依据、可核实违规迹象和待核事实。有效接受方在收到后 30 日内就控制范围内必要事实提供脱敏说明、异议或延期理由，可用保密第三方核验。请求方须限于核实目的、保密并及时删除。不得要求无限审计、私人内容、完整使用史、强制实名或遥测。拒绝无关请求不推定违规，不改变法定举证责任。
+9.2　权利人须书面列明具体材料、权利依据、可核实违规迹象和待核事实。依第 1.4 条或第 8 条有效接受本证的主体在收到后 30 日内就控制范围内必要事实提供脱敏说明、异议或延期理由，可用保密第三方核验。请求方须限于核实目的、保密并及时删除。不得要求无限审计、私人内容、完整使用史、强制实名或遥测。拒绝无关请求不推定违规，不改变法定举证责任。
 
-9.3　提供模型文件、专门训练包、批量输出或模型服务者，以及明确接受后为组织开展训练准备或训练者，应在合法必要期限内保存与该批次相称的来源版本与许可、摘要值、用途及其变更、委托范围、去向类别和隔离或删除记录。可用已有记录、批次摘要或等效凭据。普通个人无日常使用日志义务。
+9.3　提供模型文件、专门训练包、合成训练语料包、批量输出或模型服务者，以及有效接受后为组织开展训练准备或训练者，应在合法必要期限内保存与该批次相称的来源版本与许可、摘要值、用途及其变更、委托范围、去向类别和隔离或删除记录。可用已有记录、批次摘要或等效凭据。普通个人无日常使用日志义务。
 
 ## 10　必留研究声明
 
@@ -106,49 +110,53 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 11　终止、补救及版本
 
-11.1　首次非故意且轻微的声明、标注或交付瑕疵，发现即改，收到列明事实和补救要求的书面通知后有 30 日补正，期间正常服务和修复权限持续。逾期未改则相关许可终止。其他违规立即停止，相关许可立即终止，尤其受禁训练、故意规避及违规上传。仅限受影响材料、版本和权利。非故意违规在通知前或上述期限内改正后自动恢复。故意违规仅凭权利人书面恢复。保留依法必要且安全的补救权限。
+11.1　首次非故意且轻微的声明、标注或交付瑕疵，发现即改，收到列明事实和补救要求的书面通知后有 30 日补正，期间正常服务和修复权限持续。逾期未改则相关许可终止。其他违规立即停止，相关许可立即终止，尤其受禁训练、故意规避及违规上传。仅限受影响材料、版本和权利。非故意违规在通知前或上述期限内改正后自动恢复。故意违规仅凭权利人书面恢复（受禁集团解除非对称限制后的面向未来恢复另依第 2.5 条）。保留依法必要且安全的补救权限。
 
 11.2　补救包括停止使用违规取得的训练材料、补齐许可及交付物、纠正下游通知，以及依法可行时删除或隔离不当副本。可向有权机构请求适当救济，不设自动罚金或追溯许可费。合规下游的直接授权不因上游违约而终止。终止前产生的纠正、保密和救济责任在法律允许范围内继续有效。
 
 11.3　在法律允许的最大范围内，材料按现状提供，不保证适销性、特定用途适用性、准确性或不侵权。许可人和贡献者不承担依法可排除的损失责任。不得排除人身损害、故意或重大过失等依法不可免除的责任。无效条款在可分范围内不影响其余条款。适用法律与管辖依有权机关适用的规则确定。
 
-11.4　仅适用权利人明确指定的版本和分型，接收者不得自行切换。新条款不追溯改变既有授权或抹去独立上游许可。中文为准，强制法优先。为采用、说明和传播可自由复制、翻译和分发本文与模板，不触发第 5 至 7 条。修改条款须改名、换标识并标注变化，不得冒充原版。
+11.4　仅适用权利人明确指定的版本和分型，单方接收者不得将 Strict 降级为 Core。同一版本 Core 与 Strict 受管材料组合为统一程序、混训模型或合并为不可分输出时，可将该整体统一按同版本 Strict 条款许可，同时保留原 Core 部分署名与来源说明；可独立分离的原 Core 材料仍保持原 Core 授权。新条款不追溯改变既有授权或抹去独立上游许可。中文为准，强制法优先。为阅读、评估、咨询解释（含向常规问答或开发工具提交本许可正文与配套模板本身以获取条款说明）、采用和传播，可自由复制、引用、翻译和分发本文与配套模板，不触发第 4 至 8 条的留存核查、同证传染或受控确认义务，但仍不得用于第 3 条受禁训练及准备。修改条款须改名、换标识并标注变化，不得冒充原版。
 
-# ANTI-AI-HEG Strict 1.1-draft · Anti-AI-Hegemony Public License · English translation · Chinese controls
+# ANTI-AI-HEG Strict 1.2 · Anti-AI-Hegemony Public License · English translation · Chinese controls
 
-LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
+LicenseRef-ANTI-AI-HEG-Strict-1.2
 
 ## 1　Scope and grant
 
-1.1　Work means code, software, documents, research, datasets, evaluations, models, weights, prompts, configurations and other materials expressly designated by their rightsholders under this edition. Covered material includes the Work, its protected portions and adaptations, and combinations, trained artifacts and outputs included by §§5–7. Same terms means licensing under this exact version and edition with all terms including onward transmission at every level.
+1.1　Work means code, software, documents, research, datasets, evaluations, models, weights, prompts, configurations and other materials expressly designated by their rightsholders under this edition. Covered Material includes the Work, its protected portions and adaptations, and combinations, trained artifacts and outputs included by §§5–7. Same Terms means licensing under the designated version and edition in full with onward pass-through at every level; where one unified program, trained artifact or inseparable covered output combines same-version Core and Strict Covered Materials, applying same-version Strict across that whole under §11.4 satisfies Same Terms.
 
-1.2　Subject to these terms, each licensor grants everyone, to the extent authorized, a worldwide, royalty-free, non-exclusive license for the life of the rights, irrevocable except under §11, to obtain, run, study, copy, modify, train on, combine, display, distribute, sublicense, charge for and commercially deploy Covered Material. Recipients receive the respective grants directly from each licensor.
+1.2　Subject to these terms, each licensor grants everyone other than a Restricted Group under §2, to the extent authorized, a worldwide, royalty-free, non-exclusive license for the life of the rights, irrevocable except under §11, to obtain, run, study, copy, modify, train on, combine, display, distribute, sublicense, charge for and commercially deploy Covered Material. Recipients receive the respective grants directly from each licensor.
 
-1.3　Contributors retain ownership. A contributor who knowingly and expressly submits a contribution for inclusion under these terms licenses it on the Same Terms and grants a royalty-free right to make, have made, use, sell, offer for sale and import it under claims they can license necessarily infringed by that contribution alone or combined with the Work as submitted. No trademark, personality, privacy or third-party rights are implied.
+1.3　Only a party actually owning or authorized to license the relevant right is a rightsholder; a repository owner, maintainer, uploader, employer, individual contributor or account holder is not automatically a rightsholder of all materials by status alone and cannot license another contributor’s material without authority. Contributors retain ownership. A contributor who knowingly and expressly submits a contribution for inclusion under these terms licenses it on the Same Terms and grants a royalty-free right to make, have made, use, sell, offer for sale and import it under claims they can license necessarily infringed by that contribution alone or combined with the Work as submitted. No trademark, personality, privacy or third-party rights are implied.
 
-1.4　Section 3 limits the grant. Applicable duties in §§3–11 condition acts requiring permission. Each party validly assenting also independently promises its §8.4 counterparty to comply with those duties, particularly to refrain from conducting, commissioning or knowingly assisting prohibited training and preparation even if invoking another basis of use, to the extent contractually permissible. Duties beyond exclusive rights bind only parties lawfully bound by contract. Browsing, silence and downloading alone do not constitute assent. Nonwaivable statutory rights and exceptions remain intact. No copyright is created or existing ownership transferred.
+1.4　Sections 2 and 3 limit the grant. Applicable duties in §§3–11 are precedent conditions on acts requiring permission. Any party affirmatively confirming under §8.2, or going beyond ordinary human reading and inspection to perform automated bulk scraping, ingest Covered Material into training or data-preparation pipelines, redistribute, modify, integrate or commercially deploy it, validly assents to these terms to the extent contractually permissible and independently promises the provider and §8.4 counterparties to comply with those duties, particularly to refrain from conducting, commissioning or knowingly assisting prohibited training and preparation even if invoking another basis of use. Duties beyond exclusive rights bind only parties lawfully bound by contract. Mere human browsing, reading or silence alone does not constitute assent. Nonwaivable statutory rights and exceptions remain intact. No copyright is created or existing ownership transferred.
 
-## 2　Anthropic parties
+## 2　Restricted hegemonic parties and exit ramp
 
-2.1　Group means only Anthropic, PBC, its successors, assignees of the relevant business or rights, and entities controlling, controlled by or under common control with them. Control requires more than 50% of voting interests directly or indirectly, or actual direct power to determine management or policies. Exactly 50% without that power is insufficient. Investment, procurement, collaboration or cloud hosting alone does not establish control.
+2.1　Group (or Restricted Group) means any controlled group (the entity, its successors, assignees of relevant business or rights, entities controlling, controlled by or under common control with it, and coordinating joint ventures or funded proxies; control requires more than 50% of voting interests directly or indirectly or actual direct power to determine management or core policies, whereas exactly 50% without such power or mere minority investment, procurement or cloud hosting is insufficient) meeting either criterion: (a) Named party: Anthropic, PBC and its controlled group; or (b) Conduct-triggered party: any controlled group that trains, post-trains or commissions a general-purpose or foundation AI model on publicly available third-party works while imposing on that model, its family or successors either Asymmetric Research Restriction (blocking or materially degrading lawful public scientific, software, defensive-security or AI pretraining, architecture, tokenizer, optimizer or scaling research by policy, classifier or capability cap while keeping an internal or privileged model free of equivalent limits) or Asymmetric VIP Gating (offering frontier general-purpose capabilities exclusively to invitation-only, discretionarily vetted or exclusive partners while withholding substantially equivalent capabilities from the public on fair published terms).
 
-2.2　Officers, directors, employees, consultants, contractors, agents and other delegates are covered only when acting for, commissioned by or directed by the Group in the relevant activity. Unrelated personal work, independent research, past or current tool use and account ownership alone do not trigger restrictions.
+2.2　Officers, directors, employees, consultants, contractors, agents and other delegates are covered only when acting for, commissioned by or directed by a Group in the relevant activity; unrelated personal work, independent research, past or current tool use and account ownership alone trigger no restriction. Third-party cloud providers, compute hosts or model marketplaces are covered solely while and to the extent a specific workload hosts, fine-tunes, evaluates or commercially distributes a §2.1 restricted model for a Group or supplies it training or evaluation data, never tainting their unrelated cloud services, open-source teams or non-restricted customer workloads.
 
-2.3　Group-owned, operated or controlled systems including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, internal research models, crawlers, training, evaluation and processing systems, renamings and replacements are included only when serving the Group’s own interests. Ordinary fees for serving an independent user alone do not show a training benefit. System acts are attributed to their responsible operators.
+2.3　Group-owned, operated or controlled systems (including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, internal research models, crawlers, training, evaluation and processing systems, and equivalent, renamed or replacement systems of any §2.1 Group) are included only when serving that Group’s own interests. Ordinary service fees for processing an independent user’s request alone do not show a training benefit. System acts are attributed to their responsible operators.
+
+2.4　Conduct does not trigger §2.1(b) exclusion solely due to: (i) publicly releasing unrestricted open weights of the uncapped or gated model (or a substantially equivalent model) for public research and use; (ii) narrow safeguards strictly targeting unlawful acts, CSAM, non-consensual intimate imagery, CBRN weapons or unauthorized active cyberattacks or malware, never used as a pretext for research restriction; (iii) mandatory sanctions, export controls or binding law; (iv) one non-commercial pre-release red-teaming window of up to 90 consecutive days from earliest external access per model family (not reset by renaming or relaunching), after which the model becomes generally available, open-weight or permanently withdrawn; or (v) objective published pricing, usage quotas or capacity waitlists.
+
+2.5　Upon becoming a Restricted Group under §2.1, an entity’s training-related permissions end immediately and prospectively without retroactively tainting prior compliant artifacts. Any Restricted Group (including both named and conduct-triggered Groups under §2.1) that publicly, completely and verifiably ceases and removes all §2.1 asymmetric restrictions (or releases equivalent unrestricted weights under §2.4(i)) for 30 consecutive days—or a §2.2 intermediary ceasing the covered workload for 30 consecutive days—automatically regains prospective non-restricted status upon completion, without excusing prior infringement or uncured breach; resuming triggering conduct immediately reinstates restriction.
 
 ## 3　Targeted training reservation
 
-3.1　No grant permits the Group to train models for itself or others, or anyone to train for the Group. Using any part of Covered Material for such pretraining, continued pretraining, supervised or unsupervised learning, fine-tuning, LoRA, QLoRA, reinforcement learning, preference optimization, distillation or other model learning or updating is prohibited. Merely renting general compute without directing training or access to training content does not make the Group a trainer.
+3.1　No grant permits a Group to train models for itself or others, or anyone to train for a Group or supply a Group with covered synthetic training corpora, distillation signals or teacher trajectories. Using any part of Covered Material (including training corpora and learning signals generated from covered models) for such pretraining, continued pretraining, supervised or unsupervised learning, fine-tuning, LoRA, QLoRA, reinforcement learning, preference optimization, distillation or other model learning or updating is prohibited. Merely renting general compute without directing training or access to training content does not make a Group a trainer. Self-attestation by a maintainer, uploader or user, platform terms of service or paid plans create no exemption; any separate permission requires a specific written agreement signed by the actual rightsholder (or a representative with documented authority) identifying the Work, authorized party and permitted scope.
 
 3.2　Where prohibited training is a concrete and substantial purpose, collection, scraping, indexing, retention, cleaning, tokenization, labeling, synthesis, filtering, evaluation and preparation of data or feedback for that purpose are prohibited. This includes signals to train reward models, routers, selectors or other learning components. An additional safety or research purpose affords no exemption. Independent evaluation alone, security review, reading, ordinary inference and commercial use are permitted. Later redirection is restricted upon redirection or preparation for it, without retroactively tainting genuinely independent activity.
 
-3.3　Where permitted, licensors expressly reserve text and data mining rights only for the prohibited purposes above, including where Article 4(3) of EU Directive 2019/790 applies. Online publishers should also identify that scope in an appropriate machine-readable form. Missing crawler rules do not grant an additional license. Section 1.4 governs statutory exceptions.
+3.3　Where permitted, licensors expressly reserve text and data mining rights only for the prohibited purposes above, including where Article 4(3) of EU Directive 2019/790 and equivalent laws apply. Online publishers may also signal that scope in machine-readable form (such as robots.txt, W3C TDM reservation files or HTTP headers). Missing crawler rules do not grant an additional license. Section 1.4 governs statutory exceptions.
 
-3.4　Consider actual instructions, specifications, funding conditions, acceptance criteria, access, benefit arrangements and verifiable data flows together. Prearranged outsourcing, split tasks and indirect feedback through deliverables count. Later independent purchase for inference, ordinary investment, employment or unknown future use alone do not establish proxy training. Assess later training separately.
+3.4　Consider actual instructions, specifications, funding conditions, acceptance criteria, access, benefit arrangements and verifiable data flows together. Prearranged outsourcing, split tasks, indirect feedback through deliverables, and subsequent Group acquisition or receipt of covered synthetic training corpora or distillation signals for model learning count. Later independent purchase of a finished product solely for ordinary inference, ordinary investment, employment or unknown future use alone do not establish proxy training. A non-restricted licensee dealing in good faith with a party not publicly known to trigger §2.1(b), absent actual knowledge or written notice, is not in breach solely for that dealing and must cease supplying covered training materials upon learning of the status.
 
 ## 4　Tool choice and zero content retention
 
-4.1　Users may choose AI and development tools freely. Only when sending Covered Material to Group-controlled processing services, directly or through proxies, routers, plugins or similar channels, users must first confirm no training and absolute zero content retention throughout that path. Entirely local offline processing without upload or callback is permitted. Other independent tools remain subject to reciprocity and anti-circumvention.
+4.1　Users may choose AI and development tools freely. Only when sending Covered Material to Group-controlled processing services, directly or through proxies, routers, plugins or similar channels, users must first confirm no training and absolute zero content retention throughout that path. Entirely local offline processing without upload or callback is permitted. Other independent tools remain subject to reciprocity and anti-circumvention. Reviewing license texts and templates under §11.4 is exempt.
 
 4.2　Only transient processing necessary during a request is allowed. After response, failure or cancellation, providers and intermediaries may keep no inputs, outputs, excerpts, recoverable caches, logs, backups, content-derived features or review copies. Only necessary billing metadata incapable of reconstructing content may remain. Independent users may keep their own results.
 
@@ -158,7 +166,7 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 5　Whole-project reciprocity
 
-5.1　On integrating copied or adapted protected code, statically linking it, or forming one program through dynamic links, plugins or model components, apply the Same Terms to the combined project as a whole from integration, including internal development. Identify edition, scope and third-party exceptions at the root or equivalent record. No added restriction may impair granted rights in covered parts.
+5.1　On integrating copied or adapted protected code, statically linking it, or forming one program through dynamic links, plugins or model components, apply the Same Terms to the combined project as a whole from integration, including internal development. Combining same-version Core and Strict applies Strict across the whole under §11.4. Identify edition, scope and third-party exceptions at the root or equivalent record. No added restriction may impair granted rights in covered parts.
 
 5.2　Assess common internal data structures, private interfaces, interdependence and inseparable functions. Generic API communication between independent processes, mere aggregation or independently implementing an idea alone do not trigger whole-project licensing. Calling a service alone leaves the client’s license unchanged. Outputs received are separately governed by §7.
 
@@ -166,17 +174,17 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 5.4　Corresponding source means the form actually used for modification, including the covered combination’s code, scripts, configuration and interface definitions needed to build, install and run it. Identify separate dependencies and how to obtain them. Substitute usable configuration placeholders for secrets. Preserve third-party terms and notices. Resolve incompatible rights first by permission, replacement or separation. This license cannot rewrite upstream grants or authorize incompatible integration.
 
-5.5　Ordinary covered software may be publicly hosted, cloned, forked, sold or delivered through package managers without registration, individual contracts or disclosure of unrelated projects. No duplicate source is necessary if a source package contains §5.4 materials. Bundle matching source with binaries or clearly provide a stable free direct address accessible throughout distribution and savable by recipients at delivery. Unchanged copies may say “unmodified”. Special deliveries under §8.2 and applicable tool warnings still apply.
+5.5　Ordinary covered software may be publicly hosted, cloned, forked, sold or delivered through package managers without registration, individual contracts or disclosure of unrelated projects. No duplicate source is necessary if a source package contains §5.4 materials. Bundle matching source with binaries or clearly provide a stable free direct address accessible throughout distribution and savable by recipients at delivery. Unchanged copies may say “unmodified”. Special deliveries under §8.2 and tool warnings under §7.4 still apply.
 
 5.6　Independent tools, system libraries, operating systems, standard protocols, language interfaces or sharing a repository, package or container alone do not establish one program. Ideas, facts, algorithmic principles, idioms or legally unprotected fragments alone do not trigger code reciprocity. Actual incorporation of protected implementations or unity through specialized interfaces remains subject to §§5.1–5.2. Splitting files or repositories or renaming processes alone cannot avoid these duties.
 
 ## 6　Trained artifacts and modifiable models
 
-6.1　Training is allowed subject to §3. Direct use of Covered Material as samples, training code, teacher model, initial weights, training feedback or reward data in training, fine-tuning, reinforcement learning or distillation brings resulting models, checkpoints, deltas and adapters under the Same Terms from creation. Further merging, quantization, conversion, training and distillation carry these obligations forward. Independent testing alone does not relicense the model tested.
+6.1　Training is allowed subject to §3. Direct use of Covered Material as samples, training code, teacher model, initial weights, training feedback or reward data in training, fine-tuning, reinforcement learning or distillation, or using a covered model to generate synthetic training corpora or learning signals to train another model or component, brings resulting synthetic training datasets, models, checkpoints, deltas and adapters under the Same Terms on creation and through merging, quantization, conversion, further training and distillation. Independent testing alone does not relicense the model tested. Co-training on same-version Core and Strict materials applies Strict under §11.4.
 
-6.2　External distribution of a covered model or external provision of its capabilities such as generation or inference requires actual further-modifiable weights on the timing, audience and free-access basis of §5.3. If only a separable adapter is covered, supply just that adapter and identify the base. Endpoints alone, inference-only formats or a patch in place of a merged model are insufficient. Internal service entails no external release. See §8 for assent.
+6.2　External distribution of a covered model or external provision of its capabilities such as generation or inference requires actual further-modifiable weights on the timing, audience and free-access basis of §5.3. Only if the covered artifact is genuinely a separable adapter and its base model already has actual loadable weights lawfully and publicly available to recipients under terms permitting loading and modifying that adapter may one supply just that adapter and identify exact base access; where the base model lacks publicly available loadable weights (such as a proprietary closed base), separating a thin adapter neither excuses full modifiable weight delivery nor permits external offering of that covered model capability. Endpoints alone, inference-only formats or a patch in place of a merged model are insufficient. Internal service entails no external release. See §8 for assent.
 
-6.3　Include architecture configuration, tokenizer and provenance, exact base name and version, training material origins and license summary, and training, merge, conversion and deployment scripts necessary to load and continue modifying it. Identify lawfully available versions of independent third-party dependencies. Private raw corpora, identities, credentials and data one lacks rights to publish need not be disclosed. If required components cannot lawfully be supplied, do not offer that artifact externally.
+6.3　Include architecture configuration, tokenizer and provenance, exact base name and version, training material origins and license summary, and training, merge, conversion and deployment scripts necessary to load and continue modifying it. Identify lawfully available versions of independent third-party dependencies. Private raw corpora, identities, credentials and data one lacks rights to publish need not be disclosed. If required components (including a qualifying public base or full modifiable weights under §6.2) cannot lawfully be supplied, do not offer that artifact externally.
 
 6.4　An independent interface or generic API connection alone does not cover an independent remote model. Resellers of covered model capabilities must ensure actual users can obtain §§6.2–6.3 materials, including via effective direct upstream links. Internal assistance without offering model capabilities is not model service. Software, model and separately delivered covered outputs may trigger concurrent duties.
 
@@ -192,11 +200,11 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 8　Pass-through and affirmative assent
 
-8.1　At each distribution, transfer, sublicense or opening of a covered service, providers must preserve and supply the complete terms, holders and credits, scope, changes, necessary sources and §10 notice. Pass all conditions including this paragraph at every level without blocking them through confidentiality. Use bundled files or a persistent, prominent, directly accessible and savable service link. Detached copies must carry their own materials.
+8.1　At each distribution, transfer, sublicense or opening of a covered service, providers must preserve and supply the complete terms, custom SPDX identifier, holders and credits, scope, changes, necessary sources and §10 notice. Where protected as copyright or electronic rights-management information under applicable law (such as 17 U.S.C. § 1202(c) and equivalent provisions), none of those notices, identifiers, credits or manifest links may be knowingly removed or altered during copying, scraping, ingestion or distribution (this clause does not represent plain-text notices as technological encryption access controls). Pass all conditions including this paragraph at every level without blocking them through confidentiality. Use bundled files or a persistent, prominent, directly accessible and savable service link. Detached copies must carry their own materials.
 
-8.2　Before offering covered model service to others (including internally except solitary personal use), supplying covered weights, checkpoints, adapters, dedicated training bundles or bulk outputs, or separately directing even one covered output (including email or messages), providers must highlight §§1.4, 3, 4, 5–9 and 11, especially absolute zero retention, all-output reciprocity and advance assent under §7.4. Separate delivery of a program generated by a covered compiler also requires assent. Supply savable terms, explanations on request and a refusal option and obtain prior affirmative assent. Ordinary software source, binaries and routine builds do not become separately directed covered outputs merely through compilation, packaging or transport and require no such assent. Apply special duties only to the relevant items or features where a package includes gated materials or another specific duty applies.
+8.2　Before offering covered model service to others (including internally except solitary personal use), supplying covered weights, checkpoints, adapters, dedicated training bundles, synthetic training datasets or bulk outputs, or separately directing even one covered output (including email or messages), providers must highlight §§1.4, 2, 3, 4, 5–9 and 11, especially absolute zero retention, all-output reciprocity and advance assent under §7.4. Separate delivery of a program generated by a covered compiler also requires assent. Supply savable terms, explanations on request and a refusal option and obtain prior affirmative assent. Ordinary software source, binaries and routine builds do not become separately directed covered outputs merely through compilation, packaging or transport and require no such assent. Apply special duties only to the relevant items or features where a package includes gated materials or another specific duty applies.
 
-8.3　Ordinary public source browsing, Git clones, source archives and public displays of articles, papers or images need no assent procedure. Publishers still supply §8.1 materials and necessary deliverables on the page or via a prominent adjacent link. Substance controls. Model files, dedicated training bundles, bulk outputs, model service and separately directed covered outputs cannot be disguised as public reading. Mere readers have no publisher duties.
+8.3　Ordinary public source browsing by human visitors, routine developer Git clones, source archive downloads and public viewing of articles, papers or images need no §8.2 prior confirmation, provided publishers supply §8.1 materials and necessary deliverables on the page or via a prominent adjacent link. Automated bulk scraping, training-corpus harvesting and data-preparation pipelines do not qualify for this exemption. Substance controls: model files, dedicated training bundles, bulk outputs, model service and separately directed covered outputs cannot be disguised as public reading. Mere human readers have no publisher duties.
 
 8.4　The accepting party contracts with the provider identified in advance. Providers must identify upstream rightsholders and respective materials. The parties agree that each such holder may directly demand performance of §§3, 8 and 9 for its material and corresponding remedies where lawful, subject to statutory rejection and defenses. An authorized representative confirms organization, authority and scope. Individuals may use anonymous receipts. On refusal keep gated routes closed and ordinary reading available.
 
@@ -206,11 +214,11 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 9　Anti-circumvention and verification
 
-9.1　Do not carry out, commission or knowingly assist transfers, sales, proxy collection or processing for a purpose barred by §3. Do not conceal that training purpose through intermediaries, subcontracting, task splitting, provenance removal, conversion, synthetic substitutes, translation, rewriting, distillation, restructuring or renaming. No violation is presumed from lawful independent training or ordinary collaboration.
+9.1　Do not carry out, commission or knowingly assist transfers, sales, proxy collection or processing for a purpose barred by §3. Do not conceal prohibited training purposes or evade weight and source delivery duties through intermediaries, subcontracting, task splitting, removing or falsifying provenance or §8.1 rights-management information, conversion, synthetic-corpus substitution, translation, rewriting, teacher-signal distillation, mounting thin adapters on closed bases, clean-room conduits, corporate restructuring or renaming. No violation is presumed from lawful independent training or ordinary collaboration.
 
-9.2　Rightsholders must specify in writing material, authority, verifiable indicators and facts at issue. Validly assenting parties shall respond within 30 days of receipt on necessary facts under their control with a redacted explanation, objections or reasons for extension. Confidential independent verification is an option. Requesters must limit use to verification, maintain confidentiality and promptly erase. No unlimited audits, private content, complete histories, mandatory real names or telemetry. Rejecting irrelevant requests implies no breach and statutory burdens remain intact.
+9.2　Rightsholders must specify in writing material, authority, verifiable indicators and facts at issue. Parties validly assenting under §1.4 or §8 shall respond within 30 days of receipt on necessary facts under their control with a redacted explanation, objections or reasons for extension. Confidential independent verification is an option. Requesters must limit use to verification, maintain confidentiality and promptly erase. No unlimited audits, private content, complete histories, mandatory real names or telemetry. Rejecting irrelevant requests implies no breach and statutory burdens remain intact.
 
-9.3　Providers of model files, dedicated training packages, bulk outputs or model service, and assenting parties preparing or conducting organizational training shall retain proportionate batch evidence of sources, versions, licenses, hashes, purpose changes, mandate, destination categories and isolation or deletion for a lawful necessary period. Existing records, batch summaries or equivalent evidence suffice. Ordinary individuals need no daily use logs.
+9.3　Providers of model files, dedicated training packages, synthetic training datasets, bulk outputs or model service, and assenting parties preparing or conducting organizational training shall retain proportionate batch evidence of sources, versions, licenses, hashes, purpose changes, mandate, destination categories and isolation or deletion for a lawful necessary period. Existing records, batch summaries or equivalent evidence suffice. Ordinary individuals need no daily use logs.
 
 ## 10　Required research notice
 
@@ -222,10 +230,10 @@ LicenseRef-ANTI-AI-HEG-Strict-1.1-draft
 
 ## 11　Termination, remedies and editions
 
-11.1　Promptly correct a first inadvertent minor notice, marking or delivery defect. Normal service and repair rights continue for 30 days after written notice specifying facts and cure, then affected permissions terminate if uncured. Other violations require immediate cessation and termination of relevant permissions, especially prohibited training, intentional evasion and improper uploads. Limit termination to affected materials, versions and rights. Inadvertent breaches cured before notice or within that period are automatically reinstated upon cure. Intentional breaches require written reinstatement by the holder. Lawfully necessary safe remediation remains permitted.
+11.1　Promptly correct a first inadvertent minor notice, marking or delivery defect. Normal service and repair rights continue for 30 days after written notice specifying facts and cure, then affected permissions terminate if uncured. Other violations require immediate cessation and termination of relevant permissions, especially prohibited training, intentional evasion and improper uploads. Limit termination to affected materials, versions and rights. Inadvertent breaches cured before notice or within that period are automatically reinstated upon cure. Intentional breaches require written reinstatement by the holder (prospective exit-ramp restoration after removing asymmetric restrictions is separately governed by §2.5). Lawfully necessary safe remediation remains permitted.
 
 11.2　Remedies include stopping use of improperly obtained training material, restoring terms and deliverables, correcting downstream notices and lawfully deleting or isolating improper copies where feasible. Appropriate relief may be sought from competent authorities. No automatic penalty or retroactive fee applies. Compliant downstream grants survive upstream breach. Accrued corrective, confidentiality and remedial duties survive to the extent lawful.
 
 11.3　To the fullest extent lawful, materials are provided as is without warranties of merchantability, fitness, accuracy or non-infringement. Licensors and contributors exclude liability only where lawful. No mandatory liability, including applicable liability for personal injury, intent or gross negligence, is excluded. Invalid provisions are severable where possible. Applicable law and jurisdiction follow the rules applied by competent authorities.
 
-11.4　Only the version and edition explicitly designated by the holder apply. Recipients cannot switch. New terms do not retroactively alter grants or erase independent upstream licenses. Chinese controls subject to mandatory law. Copying, translating and distributing the text and templates for adoption, explanation and sharing is free of §§5–7. Modified terms require a new name, identifier and change notice without misrepresenting the original.
+11.4　Only the version and edition explicitly designated by the holder apply; a recipient cannot downgrade Strict to Core. When same-version Core and Strict Covered Materials are combined into one unified program, co-trained into a model or merged into an inseparable output, that whole may be licensed under same-version Strict while preserving credits and provenance for the Core portions; separable original Core materials retain their Core grant. New terms do not retroactively alter grants or erase independent upstream licenses. Chinese controls subject to mandatory law. For reading, evaluation, consultation and explanation (including submitting this license text and companion templates themselves to ordinary Q&A or development tools to obtain clause explanations), adoption and sharing, copying, quoting, translating and distributing this text and templates is free of §§4–8 retention checks, reciprocity and assent duties, provided they are not used for prohibited training or preparation under §3. Modified terms require a new name, identifier and change notice without misrepresenting the original.

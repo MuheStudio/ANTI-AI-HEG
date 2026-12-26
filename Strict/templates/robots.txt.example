@@ -1,4 +1,14 @@
-# Optional example for a dedicated path only. Check actual crawler identities.
-# This neither authenticates crawlers nor expresses the whole license.
+# Optional example for self-hosted domains you control. Does not govern GitHub-hosted repos.
+# User-Agent strings are self-asserted; Claude-Agent hosted browsers use the dynamic /.well-known/sail feed.
+# Explicit crawler groups take precedence over draft AI preference tokens.
 User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /restricted-training/
+
+User-agent: Claude-SearchBot
+Disallow: /restricted-training/
+
+User-agent: __usage_ai-training
 Disallow: /restricted-training/

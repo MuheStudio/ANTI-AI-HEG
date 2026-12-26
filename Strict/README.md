@@ -1,20 +1,20 @@
-# ANTI-AI-HEG Strict 1.1-draft
+# ANTI-AI-HEG Strict 1.2
 
-集团路径须绝对零内容留存。包括受管工具自动保存、编译产物与独立聊天回复在内的完整输出均受第 1.4、7 条约束。先确认全部文件权属。
+受禁集团路径须绝对零内容留存。包括受管工具自动保存、编译产物与独立聊天回复在内的完整输出均受第 1.4、7 条约束。先确认全部文件权属。
 
-1. 仅用于自己有权许可的范围。保留上游许可与署名，冲突先拆分或取得许可。只采用本分型，不要把两个 LICENSE 同放让接收者任选。
-2. 将 LICENSE 原样放入项目，填完 NOTICE 的方括号。声明与解释放一起。普通公开源码库包含实际构建材料即可，无需逐个确认。模板可选，核对网站路径和条款后使用。
-3. 整合为统一程序从整合时整体同证。内部开发可保密。发二进制包或做外部服务要给实际接收者或用户同版源码。模型文件、服务和特定输出另查 §§6–8，向集团服务提交先查 §4。独立训练允许，直接学习成果同证。
-4. 发布前以接收者身份下载一次。换版需权利基础，不能自动覆盖旧授权。草案属于源码可用许可，有对象与用途限制，不能宣称 OSI 开源或 GPL 兼容。
+1. 仅用于自己实际拥有或获授权许可的范围（维护者或上传者身份不自动构成全部材料权利人）。保留上游许可与署名，冲突先拆分或取得许可。采用时只放一种分型；同版 Core 与 Strict 组合或混训按 §11.4 统一适用同版 Strict，不得将 Strict 降级为 Core。
+2. 将 `LICENSE` 原样放入项目，填完 `NOTICE` 的方括号。声明与解释放一起。人类普通浏览与常规开发源码克隆包含实际构建材料即可，无需逐人点击；自动化爬虫与训练采集管线不享免确认豁免。
+3. 整合为统一程序从整合时整体同证。内部开发可保密。发二进制包或做外部服务要给实际接收者或用户同版源码。模型文件、合成训练语料、服务和特定输出另查 §§6–8（禁止闭源底座挂薄适配器架空），向受禁集团服务提交业务材料先查 §4（仅咨询本许可正文受 §11.4 豁免）。
+4. 发布前以接收者身份下载一次。换版需权利基础，不能自动覆盖旧授权。本证属于附对象与用途限制的源码可用许可证，不能宣称 OSI 开源或 GPL 兼容。
 
-Absolute zero content retention on Group routes. Entire outputs including autosaves, builds and independent replies fall under §§1.4 and 7. Verify all file rights first.
+Absolute zero content retention on Restricted Group routes. Entire outputs including autosaves, builds and independent replies fall under §§1.4 and 7. Verify all file rights first.
 
-1. Apply only within your authority. Keep upstream grants and credits. Resolve conflicts or separate components. Choose this edition alone.
-2. Copy LICENSE unchanged and complete NOTICE. Keep the sentence and explanation together. Ordinary source repositories with build materials need no individual assent. Adapt optional templates before deployment.
-3. Unified integration carries the same terms. Internal work may remain private. Give recipients of binaries and external service users matching source. Check §§6–8 for models and output and §4 before Group submission. Independent training is allowed with reciprocity for direct learning.
-4. Test downloads as a recipient. Changes require authority and cannot rewrite existing grants. Source-available review draft with targeted restrictions. Do not claim OSI status or GPL compatibility.
+1. Apply only within rights you actually own or hold authority to license (maintainer or uploader status alone is insufficient). Keep upstream grants and credits. Adopt one edition; combining or co-training same-version Core and Strict upgrades the whole to same-version Strict under §11.4, with no downgrade from Strict to Core.
+2. Copy `LICENSE` unchanged and complete `NOTICE`. Keep the sentence and explanation together. Human browsing and routine developer source clones with build materials need no individual click; automated scraping and training harvesting are not exempt.
+3. Unified integration carries the Same Terms. Internal work may remain private. Give recipients of binaries and external service users matching source. Check §§6–8 for models, synthetic training corpora and outputs (no thin-adapter evasion on closed bases), and §4 before Restricted Group submission (consulting tools on this license text itself is exempt under §11.4).
+4. Test downloads as a recipient. Changes require authority and cannot rewrite existing grants. Source-available license with targeted restrictions. Do not claim OSI status or GPL compatibility.
 
-`LicenseRef-ANTI-AI-HEG-Strict-1.1-draft` · LICENSE SHA-256 `7ac7563e6c4b855a6cac76954af87e2ddf996e2766190c9a9c256e9184c7a530`
+`LicenseRef-ANTI-AI-HEG-Strict-1.2` · LICENSE SHA-256 `e3adfa26aac6f055384c9c1ccb01460f54517a0dc8ea48c2c4423eac31f9933f`
 
 This project involves LLM research.
 

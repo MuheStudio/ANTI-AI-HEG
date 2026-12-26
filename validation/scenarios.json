@@ -301,15 +301,18 @@
   {
     "name": "偶然混入",
     "edition": "Strict",
-    "status": 1,
+    "status": 2,
     "input": {
       "role": "use",
       "purpose": "accident"
     },
     "include": [
+      "strictAccident",
       "learn"
     ],
-    "exclude": []
+    "exclude": [
+      "accident"
+    ]
   },
   {
     "name": "核实零留存",
@@ -2184,5 +2187,547 @@
     "exclude": [
       "gate"
     ]
+  },
+  {
+    "name": "条款咨询免触发留存违约",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "consult",
+      "route": "store"
+    },
+    "include": [
+      "consult"
+    ],
+    "exclude": [
+      "stop",
+      "route",
+      "pass",
+      "gate"
+    ]
+  },
+  {
+    "name": "条款咨询免触发留存违约",
+    "edition": "Strict",
+    "status": 0,
+    "input": {
+      "role": "consult",
+      "route": "store"
+    },
+    "include": [
+      "consult"
+    ],
+    "exclude": [
+      "stop",
+      "route",
+      "pass",
+      "gate"
+    ]
+  },
+  {
+    "name": "借条款咨询名义为集团训模型",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "consult",
+      "purpose": "target",
+      "route": "store"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": [
+      "consult"
+    ]
+  },
+  {
+    "name": "借条款咨询名义为集团训模型",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "consult",
+      "purpose": "target",
+      "route": "store"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": [
+      "consult"
+    ]
+  },
+  {
+    "name": "条款咨询与发布源码冲突",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "consult",
+      "source": true
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": [
+      "consult"
+    ]
+  },
+  {
+    "name": "条款咨询与发布源码冲突",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "consult",
+      "source": true
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": [
+      "consult"
+    ]
+  },
+  {
+    "name": "公开底座可分离适配器模型服务",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "adapter": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "adapter",
+      "gate",
+      "yes",
+      "pass",
+      "proof"
+    ],
+    "exclude": [
+      "model",
+      "closedBase"
+    ]
+  },
+  {
+    "name": "公开底座可分离适配器模型服务",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "adapter": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "adapter",
+      "gate",
+      "yes",
+      "pass",
+      "proof"
+    ],
+    "exclude": [
+      "model",
+      "closedBase"
+    ]
+  },
+  {
+    "name": "闭源底座薄适配器对外模型服务",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "adapter": true,
+      "closedBase": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "closedBase",
+      "adapter"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "闭源底座薄适配器对外模型服务",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "model": true,
+      "adapter": true,
+      "closedBase": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "closedBase",
+      "adapter"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "闭源底座薄适配器单独对外分发",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "adapter": true,
+      "closedBase": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "closedBase",
+      "adapter"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "闭源底座薄适配器单独对外分发",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "adapter": true,
+      "closedBase": true,
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "closedBase",
+      "adapter"
+    ],
+    "exclude": [
+      "model"
+    ]
+  },
+  {
+    "name": "未选模型或适配器却勾选闭源底座",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "closedBase": true
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": [
+      "closedBase"
+    ]
+  },
+  {
+    "name": "未选模型或适配器却勾选闭源底座",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "closedBase": true
+    },
+    "include": [
+      "mismatch"
+    ],
+    "exclude": [
+      "closedBase"
+    ]
+  },
+  {
+    "name": "同版Core与Strict代码组合升级",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "use",
+      "integrate": true,
+      "crossEdition": true
+    },
+    "include": [
+      "upgradeStrict",
+      "code"
+    ],
+    "exclude": [
+      "compatStrict"
+    ]
+  },
+  {
+    "name": "同版Core与Strict代码组合升级",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "integrate": true,
+      "crossEdition": true
+    },
+    "include": [
+      "compatStrict",
+      "code"
+    ],
+    "exclude": [
+      "upgradeStrict"
+    ]
+  },
+  {
+    "name": "同版Core与Strict数据混训模型",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "use",
+      "purpose": "own",
+      "crossEdition": true
+    },
+    "include": [
+      "upgradeStrict",
+      "learn"
+    ],
+    "exclude": [
+      "compatStrict"
+    ]
+  },
+  {
+    "name": "同版Core与Strict数据混训模型",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "own",
+      "crossEdition": true
+    },
+    "include": [
+      "compatStrict",
+      "learn"
+    ],
+    "exclude": [
+      "upgradeStrict"
+    ]
+  },
+  {
+    "name": "受管模型产合成训练语料转供集团",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "resultKind": "chat"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "受管模型产合成训练语料转供集团",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "use",
+      "purpose": "target",
+      "resultKind": "chat"
+    },
+    "include": [
+      "ban"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "多租户云平台无关客户工作负载 (§2.2)",
+    "edition": "Core",
+    "status": 0,
+    "input": {
+      "role": "use",
+      "purpose": "ordinary"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "ban",
+      "stop"
+    ]
+  },
+  {
+    "name": "多租户云平台无关客户工作负载 (§2.2)",
+    "edition": "Strict",
+    "status": 0,
+    "input": {
+      "role": "use",
+      "purpose": "ordinary"
+    },
+    "include": [
+      "ordinary"
+    ],
+    "exclude": [
+      "ban",
+      "stop"
+    ]
+  },
+  {
+    "name": "已满30日公开解除封锁主体的独立训练 (§2.5)",
+    "edition": "Core",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "own"
+    },
+    "include": [
+      "learn"
+    ],
+    "exclude": [
+      "ban"
+    ]
+  },
+  {
+    "name": "已满30日公开解除封锁主体的独立训练 (§2.5)",
+    "edition": "Strict",
+    "status": 1,
+    "input": {
+      "role": "use",
+      "purpose": "own"
+    },
+    "include": [
+      "learn"
+    ],
+    "exclude": [
+      "ban"
+    ]
+  },
+  {
+    "name": "非对称研究封锁触发状态未查清 (§2.1/§3.4)",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "purpose": "unclear"
+    },
+    "include": [
+      "unclear"
+    ],
+    "exclude": [
+      "learn"
+    ]
+  },
+  {
+    "name": "非对称研究封锁触发状态未查清 (§2.1/§3.4)",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "use",
+      "purpose": "unclear"
+    },
+    "include": [
+      "unclear"
+    ],
+    "exclude": [
+      "learn"
+    ]
+  },
+  {
+    "name": "合成训练语料包分发缺事前确认 (§8.1/§8.2)",
+    "edition": "Core",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "bundle": true,
+      "consent": "no",
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "missing",
+      "proof"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "合成训练语料包分发缺事前确认 (§8.1/§8.2)",
+    "edition": "Strict",
+    "status": 2,
+    "input": {
+      "role": "publish",
+      "bundle": true,
+      "consent": "no",
+      "ready": "yes"
+    },
+    "include": [
+      "gate",
+      "missing",
+      "proof"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "维护者无贡献者实际授权对外发源码 (§1.3/§3.1)",
+    "edition": "Core",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "rights": "no",
+      "ready": "yes"
+    },
+    "include": [
+      "rights",
+      "src"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "维护者无贡献者实际授权对外发源码 (§1.3/§3.1)",
+    "edition": "Strict",
+    "status": 4,
+    "input": {
+      "role": "publish",
+      "source": true,
+      "rights": "no",
+      "ready": "yes"
+    },
+    "include": [
+      "rights",
+      "src"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "贡献者权属尚未核实准备发模型权重 (§1.3)",
+    "edition": "Core",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "weights": true,
+      "rights": "unknown",
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "review",
+      "model",
+      "gate"
+    ],
+    "exclude": []
+  },
+  {
+    "name": "贡献者权属尚未核实准备发模型权重 (§1.3)",
+    "edition": "Strict",
+    "status": 3,
+    "input": {
+      "role": "publish",
+      "weights": true,
+      "rights": "unknown",
+      "consent": "yes",
+      "ready": "yes"
+    },
+    "include": [
+      "review",
+      "model",
+      "gate"
+    ],
+    "exclude": []
   }
 ]
